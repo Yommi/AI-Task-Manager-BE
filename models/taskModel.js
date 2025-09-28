@@ -13,7 +13,7 @@ const taskSchema = new mongoose.Schema(
     },
     description: String,
     dueDate: Date,
-    completed: {
+    status: {
       type: Boolean,
       default: false,
     },

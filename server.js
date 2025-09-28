@@ -17,7 +17,7 @@ const app = require("./app");
 
 const database = process.env.DB_URL;
 
-const db = database
+const db = database   
   .replace("<db_username>", process.env.DB_USERNAME)
   .replace("<db_password>", process.env.DB_PASSWORD);
 
